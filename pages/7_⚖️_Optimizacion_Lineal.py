@@ -187,7 +187,10 @@ def main():
     <div class="optimization-header">
         <h1>⚖️ Optimización Lineal de Asignaciones</h1>
         <p style="font-size: 1.2rem; margin-top: 1rem;">
-            Maximización del Revenue Esperado mediante Programación Lineal
+            <strong>Objetivo de Negocio:</strong> Asignar el comercial ideal a cada oportunidad para maximizar el ingreso total.
+        </p>
+        <p style="font-size: 1rem; opacity: 0.9;">
+            Este módulo utiliza <strong>Programación Lineal</strong> para resolver un rompecabezas complejo: ¿Cómo distribuir las oportunidades limitadas entre el equipo de ventas respetando sus capacidades y especialidades, de modo que el retorno financiero sea el máximo posible?
         </p>
     </div>
     """, unsafe_allow_html=True)

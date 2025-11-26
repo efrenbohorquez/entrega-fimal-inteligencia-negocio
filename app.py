@@ -421,6 +421,7 @@ def main():
 
     # Sección de métodos
     st.markdown("## 🧠 Métodos de Machine Learning Implementados")
+    st.markdown("Cada modelo ha sido seleccionado para resolver un desafío específico del ciclo de ventas B2B.")
 
     col1, col2 = st.columns(2)
 
@@ -429,13 +430,13 @@ def main():
         st.markdown("""
         <div class="method-card">
             <div class="method-icon">🧠</div>
-            <div class="method-title">Redes Neuronales Artificiales (ANN)</div>
+            <div class="method-title">Redes Neuronales (ANN)</div>
             <div class="method-description">
-                Modelo de deep learning con arquitectura optimizada para predicción 
-                de probabilidad de cierre en oportunidades B2B complejas.
+                <strong>Objetivo:</strong> Predecir la probabilidad exacta de cierre de cada oportunidad.<br>
+                <strong>Cómo funciona:</strong> Analiza patrones complejos no lineales en el histórico de ventas (duración, interacciones, tipo de cliente) para calificar leads con mayor precisión que la intuición humana.
             </div>
             <div class="method-metrics">
-                <strong>📊 Accuracy:</strong> 87.3% | <strong>🎯 Precision:</strong> 0.89 | <strong>⚡ Recall:</strong> 0.85
+                <strong>📊 Accuracy:</strong> 87.3% | <strong>🎯 Precision:</strong> 0.89 | <strong>⚡ Impacto:</strong> Priorización de leads
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -446,11 +447,11 @@ def main():
             <div class="method-icon">🚀</div>
             <div class="method-title">XGBoost Regression</div>
             <div class="method-description">
-                Algoritmo de gradient boosting para predicción precisa de montos 
-                de oportunidad con interpretabilidad avanzada.
+                <strong>Objetivo:</strong> Estimar el valor monetario real esperado de una oportunidad.<br>
+                <strong>Cómo funciona:</strong> Utiliza árboles de decisión potenciados por gradiente para corregir sesgos en las estimaciones manuales de los comerciales, reduciendo la incertidumbre del pipeline.
             </div>
             <div class="method-metrics">
-                <strong>📊 R² Score:</strong> 0.856 | <strong>🎯 RMSE:</strong> $245M | <strong>⚡ MAPE:</strong> 8.7%
+                <strong>📊 R² Score:</strong> 0.856 | <strong>🎯 RMSE:</strong> $245M | <strong>⚡ Impacto:</strong> Forecast financiero real
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -462,11 +463,11 @@ def main():
             <div class="method-icon">🌳</div>
             <div class="method-title">Random Forest</div>
             <div class="method-description">
-                Ensemble de árboles de decisión para clasificación robusta 
-                con análisis de feature importance detallado.
+                <strong>Objetivo:</strong> Clasificar oportunidades y entender qué factores impulsan el éxito.<br>
+                <strong>Cómo funciona:</strong> Crea múltiples árboles de decisión para identificar las variables más influyentes (Feature Importance) en el cierre de negocios, proporcionando explicabilidad.
             </div>
             <div class="method-metrics">
-                <strong>📊 Accuracy:</strong> 84.1% | <strong>🎯 F1-Score:</strong> 0.83 | <strong>⚡ AUC:</strong> 0.91
+                <strong>📊 Accuracy:</strong> 84.1% | <strong>🎯 F1-Score:</strong> 0.83 | <strong>⚡ Impacto:</strong> Estrategia comercial
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -477,11 +478,11 @@ def main():
             <div class="method-icon">🎯</div>
             <div class="method-title">K-Means Clustering</div>
             <div class="method-description">
-                Segmentación inteligente en 4 clusters para personalización 
-                de estrategias comerciales por perfil de oportunidad.
+                <strong>Objetivo:</strong> Segmentar la cartera de clientes para personalizar la estrategia.<br>
+                <strong>Cómo funciona:</strong> Agrupa oportunidades similares en 4 clusters basándose en comportamiento y valor, permitiendo aplicar tácticas diferenciadas (e.g., Fidelización vs. Cierre Rápido).
             </div>
             <div class="method-metrics">
-                <strong>📊 Silhouette:</strong> 0.73 | <strong>🎯 Clusters:</strong> 4 | <strong>⚡ Inertia:</strong> 2.1M
+                <strong>📊 Silhouette:</strong> 0.73 | <strong>🎯 Clusters:</strong> 4 | <strong>⚡ Impacto:</strong> Personalización masiva
             </div>
         </div>
         """, unsafe_allow_html=True)

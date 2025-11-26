@@ -312,15 +312,16 @@ def main():
         return
     
     st.markdown("""
-    ### 📖 ¿Qué es Monte Carlo?
+    ### 📖 ¿Por qué Simulación Monte Carlo?
     
-    La **simulación Monte Carlo** es una técnica que utiliza muestreo aleatorio repetido para obtener 
-    resultados numéricos sobre variables inciertas. En nuestro caso:
+    En el mundo real, el futuro es incierto. Un forecast tradicional de "número único" (ej: "Venderemos $30B") suele ser incorrecto porque no considera la variabilidad.
     
-    - ✅ Modela la incertidumbre en probabilidades de cierre
-    - ✅ Simula miles de escenarios posibles del pipeline
-    - ✅ Cuantifica riesgos y probabilidades de eventos extremos
-    - ✅ Ayuda en la toma de decisiones bajo incertidumbre
+    **Este módulo responde preguntas críticas de negocio:**
+    - 🎲 **¿Qué tan seguro es nuestro forecast?** (Rango de confianza)
+    - ⚠️ **¿Cuál es el peor escenario posible?** (Para preparar planes de contingencia)
+    - 🚀 **¿Cuál es el potencial máximo realista?** (Para establecer metas agresivas)
+    
+    Al simular 10,000+ futuros posibles, transformamos la incertidumbre en riesgos calculados y gestionables.
     """)
     
     st.markdown("---")
