@@ -345,7 +345,7 @@ def main():
             with col3:
                 st.metric(
                     label="🔄 Reasignaciones",
-                    value=f"{stats['num_changes']}",
+                    value=f"{stats['num_cambios']}",
                     delta=f"{stats['pct_cambios']:.1f}% del total"
                 )
             
