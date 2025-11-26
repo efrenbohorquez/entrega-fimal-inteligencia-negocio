@@ -1,4 +1,5 @@
-# TelcoB2B Analytics Platform
+# TelcoB2B Analytics App 🚀
+**Última Actualización:** 25 de Noviembre, 2025 (Optimización de Módulos y Documentación)
 
 🚀 **Plataforma de Analítica Avanzada con Machine Learning para Maximizar Revenue B2B**
 
